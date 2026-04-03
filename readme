@@ -1,0 +1,10 @@
+ Description:
+  This project demonstrates two types of responsive navigation bars:
+  1. A custom navigation bar built using CSS Flexbox
+  2. A Bootstrap 5 navigation bar with a responsive hamburger menu
+
+  Features:
+  - Responsive design for mobile, tablet, and desktop
+  - Flexbox layout with media queries
+  - Bootstrap navbar with working toggle functionality
+  - Font Awesome icon used for the hamburger menu
